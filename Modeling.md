@@ -1,4 +1,4 @@
-## Feature Engineering
+# Feature Engineering
 
 The majority of the dataset is text-based. The underlying intuition behind these methods is that text in approved proposals and text in rejected proposals will have unique characteristics. These characteristics are found by coercing the text data into a numerical format and then putting it into a classification model.
 
@@ -30,8 +30,16 @@ Predictive information could not be gleaned from terms that appeared only once a
 * **Email addresses present in essays**. Teachers are not allowed to include email addresses in the essays. The count of “@” symbol is used as a proxy for emails present in the essays.
 * **URLs present in essays**. Website links are also not allowed in essays. We counted the number of times any of the following strings show up in essays. The list of strings we searched for included: “www”, “.com”, .”org”, and “.edu”. 
 
+All numerical variables were normalized and smoothed using the [Scikit-Learn Normalize](http://scikit-learn.org/stable/modules/generated/sklearn.preprocessing.normalize.html) package. Binary variables were not normalized. 
+
+We also considered several other features such as spell-checking and  topic analysis using the [gensim library](https://pypi.python.org/pypi/gensim). Ultimately, we decided against using these features. Time and data constraints were the biggest factors limiting the features we engineered. 
+
 ![](https://github.com/justinmaojones/DonorsChooseAutoScreening/blob/master/misc/Picture_FeatureEngineering.jpg)
 
 A simplified illustration of some features we would extract from essay data. We identified proxies for prices, emails, and urls and encoded into features, and tokenized essays into unigrams. 
 
-## Sampling
+# Systematic vs. Random Sampling
+
+To split the data into training and test sets, we set a pivot date such that all proposals created before that date would belong to the training set and the rest would belong to the test set. Proposals with null ‘created date’ values were thrown out (there were only a few of these). The advantage over a random split was twofold. First, the split more closely represents the actual production environment. Secondly, splitting on a date would allow us to generate time-based features. Although we did not include any time-based features in the model we built, we believe some features could be very powerful. For example, each teacher is associated with an average of 5 projects. This suggests that many teachers are repeat users of the site for hosting projects. It intuitively makes sense that teachers who have a track record of historical successes are likely to be approved in the future and teachers that are new to the site might encounter more problems with getting their projects approved. 
+
+Our pivot date - May 1st, 2013 - was set to place 70% of rejected proposals into the training set and 30% into test. We split on rejected proposals rather than the whole dataset because the dataset is only 3% rejects - they were the limiting factor. Of the approved proposals before that date, we took a random subset so they would match the rejected proposals in number, and thereby improve modeling results.
