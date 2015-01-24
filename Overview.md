@@ -3,7 +3,4 @@ DonorsChoose.org is an online donation marketplace that connects teachers to don
 In order to ensure the integrity of its website and hosted projects, Donors Choose employs a “small army” of 50 volunteers to screen projects that teachers submit. Proposals that meet screening requirements are posted and the rest are sent back to teachers for revisions. Unfortunately, this screening process is labor-intensive, and the number of proposals is growing.  The number of submissions was already up to 150,000 by October 2014.  At 8 minutes of review time per submission, volunteers have spent around 20,000 hours reviewing submissions in 2014 alone!  That doesn't include management time.
 
 Our team sought to develop a method for reducing this workload with an automated screening process. The auto-screening process would approve as many “good” proposals as it could find while flagging the remainder for manual review.
-
-The screening process is incredibly labor intensive. According to Donors Choose, each proposal takes up to 8 minutes to process. At that rate, 150,000 proposals would require an estimated total 20,000 hours of volunteer time. Donors Choose employs a team of 50 volunteers to screen proposals. This does not include in-house paid staff needed to manage the effort.  If a tool could automatically approve even just 30% of the “good” projects, at the current volume of projects, that translates to nearly 6,000 hours in savings. 
-
 ![](https://github.com/justinmaojones/DonorsChooseAutoScreening/blob/master/misc/Picture_ProjectProposalsPerYear.jpg)
