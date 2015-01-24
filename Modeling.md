@@ -29,3 +29,9 @@ Predictive information could not be gleaned from terms that appeared only once a
 * **Mentions of amount of money requested in essays**. Teachers are not allowed to manually put in the amount of money requested. This amount should be calculated automatically based on the materials requested. Both the count of and binary indication of “$” sign is used as an indicator of whether the essay contains any mention of amount of money requested.
 * **Email addresses present in essays**. Teachers are not allowed to include email addresses in the essays. The count of “@” symbol is used as a proxy for emails present in the essays.
 * **URLs present in essays**. Website links are also not allowed in essays. We counted the number of times any of the following strings show up in essays. The list of strings we searched for included: “www”, “.com”, .”org”, and “.edu”. 
+
+![](https://github.com/justinmaojones/DonorsChooseAutoScreening/blob/master/misc/Picture_FeatureEngineering.jpg)
+
+A simplified illustration of some features we would extract from essay data. We identified proxies for prices, emails, and urls and encoded into features, and tokenized essays into unigrams. 
+
+## Sampling
