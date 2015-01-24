@@ -2,8 +2,6 @@ DonorsChoose.org is an online donation marketplace that connects teachers to don
 
 In order to ensure the integrity of its website and hosted projects, Donors Choose employs a “small army” of 50 volunteers to screen projects that teachers submit. Proposals that meet screening requirements are posted and the rest are sent back to teachers for revisions. Unfortunately, this screening process is labor-intensive, and the number of proposals is growing.
 
-Our team sought to develop a method for reducing this workload with an automated screening process. This idea forms the basis of our project.
-
-The auto-screening process would approve as many “good” proposals as it could find while flagging the remainder for manual review.
+Our team sought to develop a method for reducing this workload with an automated screening process. The auto-screening process would approve as many “good” proposals as it could find while flagging the remainder for manual review.
 
 ![](https://github.com/justinmaojones/DonorsChooseAutoScreening/blob/master/misc/Picture_TeachForThePlanet.jpg)
