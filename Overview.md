@@ -6,3 +6,4 @@ Our team sought to develop a method for reducing this workload with an automated
 
 The auto-screening process would approve as many “good” proposals as it could find while flagging the remainder for manual review.
 
+![](https://github.com/justinmaojones/DonorsChooseAutoScreening/blob/master/misc/Picture_TeachForThePlanet.jpg)
