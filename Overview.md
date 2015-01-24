@@ -4,4 +4,4 @@ In order to ensure the integrity of its website and hosted projects, Donors Choo
 
 Our team sought to develop a method for reducing this workload with an automated screening process. The auto-screening process would approve as many “good” proposals as it could find while flagging the remainder for manual review.
 
-![](https://github.com/justinmaojones/DonorsChooseAutoScreening/blob/master/misc/Picture_TeachForThePlanet.jpg)
+![](https://github.com/justinmaojones/DonorsChooseAutoScreening/blob/master/misc/Picture_ProjectProposalsPerYear.jpg)
